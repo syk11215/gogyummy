@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211713">
+  <title>불판집 | 오늘도 맛있게 굽습니다</title>
+  <style>
+    :root { --ink:#211713; --cream:#f8f3eb; --orange:#e76b36; --muted:#766b63; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--cream); color:var(--ink); font-family:Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1100px, calc(100% - 40px)); margin:auto; }
+    header { height:76px; display:flex; align-items:center; justify-content:space-between; }
+    .logo { font-size:23px; font-weight:900; letter-spacing:-1.5px; }
+    .logo span { color:var(--orange); }
+    nav { display:flex; align-items:center; gap:28px; font-size:14px; font-weight:700; }
+    nav a:hover { color:var(--orange); }
+    .reserve { background:var(--ink); color:white; padding:12px 18px; border-radius:5px; }
+    .hero { min-height:550px; display:grid; grid-template-columns:1.05fr .95fr; align-items:center; gap:45px; padding:45px 0 70px; }
+    .eyebrow { color:var(--orange); font-size:13px; font-weight:800; letter-spacing:2px; }
+    h1 { font-size:clamp(42px,6vw,72px); line-height:1.12; letter-spacing:-4px; margin:16px 0; }
+    h1 em { color:var(--orange); font-style:normal; }
+    .hero p { color:var(--muted); line-height:1.8; font-size:17px; margin:0 0 28px; }
+    .button { display:inline-block; padding:15px 22px; background:var(--orange); color:white; border-radius:5px; font-weight:800; }
+    .photo { min-height:390px; border-radius:10px; background:linear-gradient(180deg,rgba(23,13,9,.04),rgba(23,13,9,.25)),url('https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=1200&q=85') center/cover; box-shadow:18px 18px 0 #ead7c4; }
+    .facts { border-top:1px solid #dfd4c8; border-bottom:1px solid #dfd4c8; display:grid; grid-template-columns:repeat(3,1fr); padding:25px 0; text-align:center; }
+    .facts strong { display:block; font-size:20px; margin-bottom:5px; }
+    .facts span { color:var(--muted); font-size:13px; }
+    section { padding:76px 0; }
+    .section-head { text-align:center; margin-bottom:34px; }
+    h2 { margin:9px 0; font-size:34px; letter-spacing:-1.5px; }
+    .section-head p { margin:0; color:var(--muted); }
+    .menu { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .menu article { background:white; padding:25px; border-radius:8px; border:1px solid #eee5dc; }
+    .menu .emoji { font-size:30px; }
+    .menu h3 { margin:15px 0 8px; font-size:19px; }
+    .menu p { color:var(--muted); line-height:1.6; min-height:44px; font-size:14px; }
+    .price { color:var(--orange); font-weight:900; }
+    .visit { background:#2b1d17; color:white; }
+    .visit .section-head p { color:#cbbeb5; }
+    .visit-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:center; }
+    .visit-card { background:#392820; padding:28px; border-radius:8px; line-height:2; }
+    .visit-card b { color:#f19a6b; display:inline-block; min-width:75px; }
+    .map { display:grid; place-items:center; min-height:245px; text-align:center; color:#e8c9b5; background:repeating-linear-gradient(45deg,#392820,#392820 18px,#33231c 18px,#33231c 36px); border-radius:8px; }
+    footer { padding:24px 0; background:#1d130f; color:#b8a99f; font-size:12px; }
+    footer .wrap { display:flex; justify-content:space-between; gap:15px; }
+    @media(max-width:720px) {
+      nav { gap:12px; font-size:12px; } nav a:not(.reserve) { display:none; }
+      .hero { grid-template-columns:1fr; gap:30px; padding-top:28px; }
+      .photo { min-height:280px; }
+      .facts { gap:8px; } .facts strong { font-size:16px; }
+      .menu { grid-template-columns:1fr; }
+      .visit-grid { grid-template-columns:1fr; }
+      footer .wrap { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="logo" href="#top">불판<span>집.</span></a>
+    <nav aria-label="주요 메뉴">
+      <a href="#menu">메뉴</a><a href="#visit">오시는 길</a><a class="reserve" href="tel:02-1234-5678">전화 예약</a>
+    </nav>
+  </header>
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">GOOD MEAT, GOOD MOMENT</div>
+        <h1>오늘 저녁은<br><em>삼겹살</em> 어때요?</h1>
+        <p>두툼하게 썰어 정성껏 숙성한 돼지고기.<br>따뜻한 불판 앞에서 맛있는 한 끼를 즐겨보세요.</p>
+        <a class="button" href="#menu">메뉴 둘러보기 →</a>
+      </div>
+      <div class="photo" role="img" aria-label="노릇하게 구워지는 삼겹살"></div>
+    </div>
+    <div class="wrap facts">
+      <div><strong>국내산 생삼겹</strong><span>매일 신선하게 준비합니다</span></div>
+      <div><strong>매일 16:00–23:00</strong><span>마지막 주문 22:00</span></div>
+      <div><strong>편안한 동네 맛집</strong><span>가족, 친구와 함께</span></div>
+    </div>
+    <section class="wrap" id="menu">
+      <div class="section-head"><div class="eyebrow">OUR FAVORITES</div><h2>불판집 대표 메뉴</h2><p>좋은 고기와 정직한 한 상을 준비합니다.</p></div>
+      <div class="menu">
+        <article><div class="emoji">🥩</div><h3>숙성 생삼겹살</h3><p>육즙 가득, 고소한 풍미가 살아 있는 대표 메뉴</p><div class="price">15,000원 <small>/ 180g</small></div></article>
+        <article><div class="emoji">🔥</div><h3>두툼 목살</h3><p>부드럽고 담백하게 즐기는 두툼한 목살</p><div class="price">15,000원 <small>/ 180g</small></div></article>
+        <article><div class="emoji">🍲</div><h3>된장술밥</h3><p>구수한 된장찌개에 밥을 더한 든든한 마무리</p><div class="price">7,000원</div></article>
+      </div>
+    </section>
+    <section class="visit" id="visit">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">COME ON IN</div><h2>불판집에서 만나요</h2><p>오늘도 맛있게 굽고 기다릴게요.</p></div>
+        <div class="visit-grid">
+          <div class="visit-card"><div><b>주소</b>서울시 마포구 맛있는길 12</div><div><b>영업시간</b>매일 16:00–23:00</div><div><b>전화</b><a href="tel:02-1234-5678">02-1234-5678</a></div><div><b>안내</b>단체석 · 예약 가능</div></div>
+          <div class="map"><div>📍<br><strong>불판집</strong><br><small>서울시 마포구 맛있는길 12</small></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>불판집 · 오늘도 맛있게 굽습니다</span><span>주소와 메뉴 정보는 실제 매장에 맞게 수정해 주세요.</span></div></footer>
+</body>
+</html>
